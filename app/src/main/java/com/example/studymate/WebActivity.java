@@ -1,0 +1,17 @@
+package com.example.studymate;
+
+import android.os.Bundle;
+import android.webkit.WebView;
+
+public class WebActivity extends BaseActivity {
+
+    @Override
+    protected void onCreate(Bundle savedInstanceState) {
+        super.onCreate(savedInstanceState);
+        setContentView(R.layout.activity_web);
+
+        WebView webView = findViewById(R.id.webView);
+        webView.getSettings().setJavaScriptEnabled(true);
+        webView.loadUrl("https://jsonplaceholder.typicode.com/");
+    }
+}
